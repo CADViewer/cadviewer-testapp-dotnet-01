@@ -9,7 +9,7 @@ AC1032
   9
 $ACADMAINTVER
  90
-      197
+        4
   9
 $DWGCODEPAGE
   3
@@ -17,7 +17,7 @@ ANSI_1252
   9
 $LASTSAVEDBY
   1
-oddbj
+stayl
   9
 $REQUIREDVERSIONS
 160
@@ -493,27 +493,27 @@ $SKPOLY
   9
 $TDCREATE
  40
-2459555.572604167
+2459555.239270822
   9
 $TDUCREATE
  40
-2459555.530937500
+2459555.530937489
   9
 $TDUPDATE
  40
-2459571.628668982
+2459824.411712153
   9
 $TDUUPDATE
  40
-2459571.587002315
+2459824.703378819
   9
 $TDINDWG
  40
-1.0851041667
+1.085431713
   9
 $TDUSRTIMER
  40
-1.0851041667
+0.0003285417
   9
 $USRTIMER
  70
@@ -553,7 +553,7 @@ $SPLINESEGS
   9
 $HANDSEED
   5
-3765
+376A
   9
 $SURFTAB1
  70
@@ -825,7 +825,7 @@ $PLIMCHECK
   9
 $PEXTMIN
  10
--9.980919592761551
+-9.98091959276155
  20
 -1.066860407482352
  30
@@ -1135,7 +1135,7 @@ ObjectDBX Classes
  90
         0
  91
-        1
+        3
 280
      0
 281
@@ -1151,7 +1151,7 @@ ObjectDBX Classes
  90
         0
  91
-        9
+        3
 280
      0
 281
@@ -1167,7 +1167,7 @@ ObjectDBX Classes
  90
      4095
  91
-        1
+        3
 280
      0
 281
@@ -1199,7 +1199,7 @@ ObjectDBX Classes
  90
      4095
  91
-       24
+        3
 280
      0
 281
@@ -1215,7 +1215,7 @@ ObjectDBX Classes
  90
      1153
  91
-       17
+        3
 280
      0
 281
@@ -1231,7 +1231,7 @@ ACDB_MLEADERSTYLE_CLASS
  90
      4095
  91
-        1
+        3
 280
      0
 281
@@ -1247,7 +1247,7 @@ ObjectDBX Classes
  90
      1152
  91
-        2
+        3
 280
      0
 281
@@ -1265,7 +1265,7 @@ EXAC_ESW
  91
         1
 280
-     0
+     1
 281
      0
   0
@@ -1281,7 +1281,7 @@ ObjectDBX Classes
  91
         1
 280
-     0
+     1
 281
      0
   0
@@ -1295,7 +1295,7 @@ ObjectDBX Classes
  90
         0
  91
-        0
+        3
 280
      0
 281
@@ -1307,11 +1307,11 @@ SPATIAL_INDEX
   2
 AcDbSpatialIndex
   3
-ObjectDBX Classes
+AutoCAD 2000
  90
         0
  91
-        0
+        3
 280
      0
 281
@@ -1327,7 +1327,7 @@ ObjectDBX Classes
  90
         0
  91
-        0
+        3
 280
      0
 281
@@ -1343,7 +1343,7 @@ ObjectDBX Classes
  90
      1025
  91
-        1
+        3
 280
      0
 281
@@ -1359,7 +1359,7 @@ ObjectDBX Classes
  90
      1025
  91
-        1
+        3
 280
      0
 281
@@ -1375,7 +1375,7 @@ ObjectDBX Classes
  90
      1153
  91
-        1
+        3
 280
      0
 281
@@ -1391,7 +1391,7 @@ ObjectDBX Classes
  90
      1153
  91
-        0
+        3
 280
      0
 281
@@ -1407,7 +1407,7 @@ ObjectDBX Classes
  90
      1153
  91
-        0
+        3
 280
      0
 281
@@ -1423,7 +1423,7 @@ ObjectDBX Classes
  90
      1153
  91
-        0
+        3
 280
      0
 281
@@ -1439,7 +1439,7 @@ ObjectDBX Classes
  90
      1153
  91
-        0
+        3
 280
      0
 281
@@ -1455,7 +1455,7 @@ ObjectDBX Classes
  90
      1153
  91
-        0
+        3
 280
      0
 281
@@ -1471,7 +1471,7 @@ ObjectDBX Classes
  90
      1153
  91
-        0
+        3
 280
      0
 281
@@ -1487,7 +1487,7 @@ ObjectDBX Classes
  90
      1153
  91
-        0
+        3
 280
      0
 281
@@ -1503,7 +1503,7 @@ ObjectDBX Classes
  90
      1153
  91
-        0
+        3
 280
      0
 281
@@ -1519,7 +1519,7 @@ ObjectDBX Classes
  90
      1153
  91
-        0
+        3
 280
      0
 281
@@ -1535,7 +1535,7 @@ ObjectDBX Classes
  90
      1153
  91
-        0
+        3
 280
      0
 281
@@ -1551,7 +1551,7 @@ ObjectDBX Classes
  90
      1153
  91
-        1
+        3
 280
      0
 281
@@ -1567,7 +1567,7 @@ ObjectDBX Classes
  90
      1153
  91
-        0
+        3
 280
      0
 281
@@ -1583,7 +1583,7 @@ ObjectDBX Classes
  90
         0
  91
-        1
+        3
 280
      0
 281
@@ -1599,7 +1599,7 @@ ObjectDBX Classes
  90
      1153
  91
-        1
+        3
 280
      0
 281
@@ -1615,7 +1615,7 @@ ObjectDBX Classes
  90
      1153
  91
-        0
+        3
 280
      0
 281
@@ -1631,7 +1631,7 @@ ObjectDBX Classes
  90
      1153
  91
-        0
+        3
 280
      0
 281
@@ -1647,7 +1647,7 @@ ObjectDBX Classes
  90
      1153
  91
-        0
+        3
 280
      0
 281
@@ -1663,7 +1663,7 @@ ObjectDBX Classes
  90
      1153
  91
-        0
+        3
 280
      0
 281
@@ -1679,7 +1679,7 @@ ObjectDBX Classes
  90
      1153
  91
-        0
+        3
 280
      0
 281
@@ -1695,7 +1695,7 @@ ObjectDBX Classes
  90
      1153
  91
-        0
+        4
 280
      0
 281
@@ -1711,9 +1711,9 @@ AcAeEditorObj
  90
      1024
  91
-        0
+        1
 280
-     0
+     1
 281
      0
   0
@@ -1727,9 +1727,9 @@ ObjectDBX Classes
  90
      1025
  91
-        0
+        1
 280
-     0
+     1
 281
      1
   0
@@ -1743,9 +1743,9 @@ AcAeEEMgrObj
  90
      1024
  91
-        0
+        1
 280
-     0
+     1
 281
      0
   0
@@ -1759,9 +1759,9 @@ ObjectDBX Classes
  90
      1025
  91
-        0
+        1
 280
-     0
+     1
 281
      1
   0
@@ -1775,9 +1775,9 @@ ObjectDBX Classes
  90
      1025
  91
-        0
+        1
 280
-     0
+     1
 281
      1
   0
@@ -1791,9 +1791,9 @@ ObjectDBX Classes
  90
      1025
  91
-        0
+        1
 280
-     0
+     1
 281
      1
   0
@@ -1807,9 +1807,9 @@ ObjectDBX Classes
  90
      1025
  91
-        0
+        1
 280
-     0
+     1
 281
      1
   0
@@ -1823,9 +1823,9 @@ ObjectDBX Classes
  90
      1025
  91
-        0
+        1
 280
-     0
+     1
 281
      1
   0
@@ -1839,9 +1839,9 @@ ObjectDBX Classes
  90
      1025
  91
-        0
+        1
 280
-     0
+     1
 281
      1
   0
@@ -1855,9 +1855,9 @@ ObjectDBX Classes
  90
      1025
  91
-        0
+        1
 280
-     0
+     1
 281
      1
   0
@@ -1871,9 +1871,9 @@ ObjectDBX Classes
  90
      1025
  91
-        0
+        1
 280
-     0
+     1
 281
      1
   0
@@ -1887,9 +1887,9 @@ ObjectDBX Classes
  90
      1025
  91
-        0
+        1
 280
-     0
+     1
 281
      1
   0
@@ -1903,9 +1903,9 @@ ObjectDBX Classes
  90
      1025
  91
-        0
+        1
 280
-     0
+     1
 281
      1
   0
@@ -1919,9 +1919,9 @@ ObjectDBX Classes
  90
      1025
  91
-        0
+        1
 280
-     0
+     1
 281
      1
   0
@@ -1935,9 +1935,9 @@ ObjectDBX Classes
  90
      1025
  91
-        0
+        1
 280
-     0
+     1
 281
      1
   0
@@ -1951,9 +1951,9 @@ ObjectDBX Classes
  90
      1025
  91
-        0
+        1
 280
-     0
+     1
 281
      1
   0
@@ -1967,9 +1967,9 @@ ObjectDBX Classes
  90
      1025
  91
-        0
+        1
 280
-     0
+     1
 281
      1
   0
@@ -1983,9 +1983,9 @@ ObjectDBX Classes
  90
      1025
  91
-        0
+        1
 280
-     0
+     1
 281
      1
   0
@@ -1999,7 +1999,7 @@ AcDbDimAssoc
  90
         0
  91
-        0
+        3
 280
      0
 281
@@ -2015,7 +2015,23 @@ ObjectDBX Classes
  90
      1024
  91
-        6
+        3
+280
+     0
+281
+     0
+  0
+CLASS
+  1
+SUN
+  2
+AcDbSun
+  3
+SCENEOE
+ 90
+     1153
+ 91
+        3
 280
      0
 281
@@ -2061,9 +2077,9 @@ AcDbViewportTableRecord
  21
 1.0
  12
-8446.36173739177
+7588.869955179862
  22
-5221.892979564021
+4824.625372895606
  13
 0.0
  23
@@ -2089,9 +2105,9 @@ AcDbViewportTableRecord
  37
 0.0
  40
-11577.68018801512
+10200.0
  41
-2.004232804232804
+2.369505494505495
  42
 50.0
  43
@@ -2103,7 +2119,7 @@ AcDbViewportTableRecord
  51
 0.0
  71
-     0
+    16
  72
   1000
  73
@@ -2162,6 +2178,8 @@ F5
    250
 421
   3355443
+361
+3766
 1001
 ACAD_NAV_VCDISPLAY
 1070
@@ -2179,7 +2197,7 @@ LTYPE
 100
 AcDbSymbolTable
  70
-     2
+     1
   0
 LTYPE
   5
@@ -2270,12 +2288,6 @@ AcDbSymbolTable
 LAYER
   5
 10
-102
-{ACAD_XDICTIONARY
-360
-13C
-102
-}
 330
 2
 100
@@ -2995,13 +3007,9 @@ A
 100
 AcDbSymbolTable
  70
-     3
+     2
 100
 AcDbDimStyleTable
- 71
-     1
-340
-27
   0
 DIMSTYLE
 105
@@ -3015,6 +3023,8 @@ AcDbDimStyleTableRecord
   2
 Standard
  70
+     0
+178
      0
 340
 11
@@ -3060,6 +3070,8 @@ ISO-25
      3
 172
      1
+178
+     0
 271
      2
 272
@@ -3087,7 +3099,7 @@ BLOCK_RECORD
 100
 AcDbSymbolTable
  70
-     4
+     3
   0
 BLOCK_RECORD
   5
@@ -3211,8 +3223,6 @@ FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF0000000000000000FFFFFFFFFFFFFFFFFFFFFF
 102
 {BLKREFS
 331
-3111
-331
 30F3
 331
 30F8
@@ -3224,6 +3234,8 @@ FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF0000000000000000FFFFFFFFFFFFFFFFFFFFFF
 3107
 331
 310C
+331
+3111
 102
 }
  70
@@ -3250,12 +3262,6 @@ AcDbDynamicBlockGUID
 BLOCK_RECORD
   5
 16C2
-102
-{ACAD_XDICTIONARY
-360
-309F
-102
-}
 330
 1
 100
@@ -3269,7 +3275,11 @@ M_Single-Flush - 09 x 21mm 2-346903-Level 1 Copy 1
 102
 {BLKREFS
 331
-3116
+1ABE
+331
+30EE
+331
+30EF
 331
 30F0
 331
@@ -3277,11 +3287,7 @@ M_Single-Flush - 09 x 21mm 2-346903-Level 1 Copy 1
 331
 30F2
 331
-30EE
-331
-30EF
-331
-1ABE
+3116
 102
 }
  70
@@ -3390,8 +3396,6 @@ D8
 D6
 100
 AcDbEntity
- 67
-     1
   8
 0
 100
@@ -3418,8 +3422,6 @@ D9
 D6
 100
 AcDbEntity
- 67
-     1
   8
 0
 100
@@ -3474,8 +3476,6 @@ AcDbText
 
 100
 AcDbAttributeDefinition
-280
-     0
   3
 Fløy
   2
@@ -3484,6 +3484,16 @@ WING
      0
 280
      1
+ 71
+     1
+ 72
+     0
+ 11
+0.0
+ 21
+0.0
+ 31
+0.0
 1001
 AcDbBlockRepETag
 1070
@@ -3516,8 +3526,6 @@ AcDbText
 
 100
 AcDbAttributeDefinition
-280
-     0
   3
 Romnummer
   2
@@ -3526,6 +3534,16 @@ ROOMNUMBER
      0
 280
      1
+ 71
+     1
+ 72
+     0
+ 11
+0.0
+ 21
+0.0
+ 31
+0.0
 1001
 AcDbBlockRepETag
 1070
@@ -3558,8 +3576,6 @@ AcDbText
 
 100
 AcDbAttributeDefinition
-280
-     0
   3
 Romnavn
   2
@@ -3568,6 +3584,16 @@ ROOMNAME
      0
 280
      1
+ 71
+     1
+ 72
+     0
+ 11
+0.0
+ 21
+0.0
+ 31
+0.0
 1001
 AcDbBlockRepETag
 1070
@@ -3829,7 +3855,7 @@ M_Single-Flush - 09 x 21mm 2-346903-Level 1 Copy 1
  10
 6340.43970189252
  20
-9150.328824174579
+9150.32882417458
  30
 0.0
  41
@@ -4047,7 +4073,7 @@ AcDbPolyline
  10
 88.86995517986362
  20
-9824.625372895608
+9824.625372895607
  10
 88.86995517986362
  20
@@ -4059,11 +4085,11 @@ AcDbPolyline
  10
 15088.86995517986
  20
-9824.625372895608
+9824.625372895607
  10
 88.86995517986362
  20
-9824.625372895608
+9824.625372895607
   0
 LWPOLYLINE
   5
@@ -4187,7 +4213,7 @@ AcDbPolyline
  10
 288.8699551798636
  20
-8524.625372895608
+8524.625372895607
  10
 288.8699551798636
  20
@@ -4199,7 +4225,7 @@ AcDbPolyline
  10
 6188.869955179864
  20
-8524.625372895608
+8524.625372895607
   0
 LWPOLYLINE
   5
@@ -4461,7 +4487,7 @@ M_Single-Flush - 09 x 21mm 2-346903-Level 1 Copy 1
  10
 7737.300208467208
  20
-9150.328824174579
+9150.32882417458
  30
 0.0
  41
@@ -4643,7 +4669,7 @@ AcDbText
  10
 2725.060129436242
  20
-9451.668386877626
+9451.668386877625
  30
 0.0
  40
@@ -4652,14 +4678,22 @@ AcDbText
 
 100
 AcDbAttribute
-280
-     0
   2
 WING
  70
      0
 280
      1
+ 71
+     1
+ 72
+     0
+ 11
+0.0
+ 21
+0.0
+ 31
+0.0
 1001
 AcDbBlockRepETag
 1070
@@ -4692,14 +4726,22 @@ AcDbText
 102
 100
 AcDbAttribute
-280
-     0
   2
 ROOMNUMBER
  70
      0
 280
      1
+ 71
+     1
+ 72
+     0
+ 11
+0.0
+ 21
+0.0
+ 31
+0.0
 1001
 AcDbBlockRepETag
 1070
@@ -4732,14 +4774,22 @@ AcDbText
 
 100
 AcDbAttribute
-280
-     0
   2
 ROOMNAME
  70
      0
 280
      1
+ 71
+     1
+ 72
+     0
+ 11
+0.0
+ 21
+0.0
+ 31
+0.0
 1001
 AcDbBlockRepETag
 1070
@@ -4804,14 +4854,22 @@ AcDbText
 
 100
 AcDbAttribute
-280
-     0
   2
 WING
  70
      0
 280
      1
+ 71
+     1
+ 72
+     0
+ 11
+0.0
+ 21
+0.0
+ 31
+0.0
 1001
 AcDbBlockRepETag
 1070
@@ -4844,14 +4902,22 @@ AcDbText
 103
 100
 AcDbAttribute
-280
-     0
   2
 ROOMNUMBER
  70
      0
 280
      1
+ 71
+     1
+ 72
+     0
+ 11
+0.0
+ 21
+0.0
+ 31
+0.0
 1001
 AcDbBlockRepETag
 1070
@@ -4884,14 +4950,22 @@ AcDbText
 
 100
 AcDbAttribute
-280
-     0
   2
 ROOMNAME
  70
      0
 280
      1
+ 71
+     1
+ 72
+     0
+ 11
+0.0
+ 21
+0.0
+ 31
+0.0
 1001
 AcDbBlockRepETag
 1070
@@ -4956,14 +5030,22 @@ AcDbText
 
 100
 AcDbAttribute
-280
-     0
   2
 WING
  70
      0
 280
      1
+ 71
+     1
+ 72
+     0
+ 11
+0.0
+ 21
+0.0
+ 31
+0.0
 1001
 AcDbBlockRepETag
 1070
@@ -4996,14 +5078,22 @@ AcDbText
 104
 100
 AcDbAttribute
-280
-     0
   2
 ROOMNUMBER
  70
      0
 280
      1
+ 71
+     1
+ 72
+     0
+ 11
+0.0
+ 21
+0.0
+ 31
+0.0
 1001
 AcDbBlockRepETag
 1070
@@ -5036,14 +5126,22 @@ AcDbText
 
 100
 AcDbAttribute
-280
-     0
   2
 ROOMNAME
  70
      0
 280
      1
+ 71
+     1
+ 72
+     0
+ 11
+0.0
+ 21
+0.0
+ 31
+0.0
 1001
 AcDbBlockRepETag
 1070
@@ -5099,7 +5197,7 @@ AcDbText
  10
 11106.86585548384
  20
-8763.732777439432
+8763.732777439433
  30
 0.0
  40
@@ -5108,14 +5206,22 @@ AcDbText
 
 100
 AcDbAttribute
-280
-     0
   2
 WING
  70
      0
 280
      1
+ 71
+     1
+ 72
+     0
+ 11
+0.0
+ 21
+0.0
+ 31
+0.0
 1001
 AcDbBlockRepETag
 1070
@@ -5139,7 +5245,7 @@ AcDbText
  10
 11106.86585548384
  20
-8488.732777439432
+8488.732777439433
  30
 0.0
  40
@@ -5148,14 +5254,22 @@ AcDbText
 107
 100
 AcDbAttribute
-280
-     0
   2
 ROOMNUMBER
  70
      0
 280
      1
+ 71
+     1
+ 72
+     0
+ 11
+0.0
+ 21
+0.0
+ 31
+0.0
 1001
 AcDbBlockRepETag
 1070
@@ -5188,14 +5302,22 @@ AcDbText
 
 100
 AcDbAttribute
-280
-     0
   2
 ROOMNAME
  70
      0
 280
      1
+ 71
+     1
+ 72
+     0
+ 11
+0.0
+ 21
+0.0
+ 31
+0.0
 1001
 AcDbBlockRepETag
 1070
@@ -5260,14 +5382,22 @@ AcDbText
 
 100
 AcDbAttribute
-280
-     0
   2
 WING
  70
      0
 280
      1
+ 71
+     1
+ 72
+     0
+ 11
+0.0
+ 21
+0.0
+ 31
+0.0
 1001
 AcDbBlockRepETag
 1070
@@ -5300,14 +5430,22 @@ AcDbText
 106
 100
 AcDbAttribute
-280
-     0
   2
 ROOMNUMBER
  70
      0
 280
      1
+ 71
+     1
+ 72
+     0
+ 11
+0.0
+ 21
+0.0
+ 31
+0.0
 1001
 AcDbBlockRepETag
 1070
@@ -5340,14 +5478,22 @@ AcDbText
 
 100
 AcDbAttribute
-280
-     0
   2
 ROOMNAME
  70
      0
 280
      1
+ 71
+     1
+ 72
+     0
+ 11
+0.0
+ 21
+0.0
+ 31
+0.0
 1001
 AcDbBlockRepETag
 1070
@@ -5412,14 +5558,22 @@ AcDbText
 
 100
 AcDbAttribute
-280
-     0
   2
 WING
  70
      0
 280
      1
+ 71
+     1
+ 72
+     0
+ 11
+0.0
+ 21
+0.0
+ 31
+0.0
 1001
 AcDbBlockRepETag
 1070
@@ -5452,14 +5606,22 @@ AcDbText
 105
 100
 AcDbAttribute
-280
-     0
   2
 ROOMNUMBER
  70
      0
 280
      1
+ 71
+     1
+ 72
+     0
+ 11
+0.0
+ 21
+0.0
+ 31
+0.0
 1001
 AcDbBlockRepETag
 1070
@@ -5492,14 +5654,22 @@ AcDbText
 FA2
 100
 AcDbAttribute
-280
-     0
   2
 ROOMNAME
  70
      0
 280
      1
+ 71
+     1
+ 72
+     0
+ 11
+0.0
+ 21
+0.0
+ 31
+0.0
 1001
 AcDbBlockRepETag
 1070
@@ -5555,7 +5725,7 @@ AcDbText
  10
 6724.96289861032
  20
-8387.739592844472
+8387.739592844471
  30
 0.0
  40
@@ -5564,14 +5734,22 @@ AcDbText
 
 100
 AcDbAttribute
-280
-     0
   2
 WING
  70
      0
 280
      1
+ 71
+     1
+ 72
+     0
+ 11
+0.0
+ 21
+0.0
+ 31
+0.0
 1001
 AcDbBlockRepETag
 1070
@@ -5604,14 +5782,22 @@ AcDbText
 101
 100
 AcDbAttribute
-280
-     0
   2
 ROOMNUMBER
  70
      0
 280
      1
+ 71
+     1
+ 72
+     0
+ 11
+0.0
+ 21
+0.0
+ 31
+0.0
 1001
 AcDbBlockRepETag
 1070
@@ -5644,14 +5830,22 @@ AcDbText
 FA1
 100
 AcDbAttribute
-280
-     0
   2
 ROOMNAME
  70
      0
 280
      1
+ 71
+     1
+ 72
+     0
+ 11
+0.0
+ 21
+0.0
+ 31
+0.0
 1001
 AcDbBlockRepETag
 1070
@@ -5745,19 +5939,19 @@ AcDbPolyline
  10
 6238.869955179865
  20
-9824.625372895608
+9824.625372895607
  10
 88.86995517986362
  20
-9824.625372895608
+9824.625372895607
  10
 88.86995517986362
  20
-8574.625372895608
+8574.625372895607
  10
 6238.869955179865
  20
-8574.625372895608
+8574.625372895607
   0
 LWPOLYLINE
   5
@@ -5779,11 +5973,11 @@ AcDbPolyline
  10
 6238.869955179865
  20
-8574.625372895608
+8574.625372895607
  10
 88.86995517986362
  20
-8574.625372895608
+8574.625372895607
  10
 88.86995517986362
  20
@@ -5915,11 +6109,11 @@ AcDbPolyline
  10
 7838.869955179863
  20
-9824.625372895608
+9824.625372895607
  10
 15088.86995517986
  20
-9824.625372895608
+9824.625372895607
  10
 15088.86995517986
  20
@@ -5957,11 +6151,11 @@ AcDbPolyline
  10
 7838.869955179863
  20
-9824.625372895608
+9824.625372895607
  10
 6238.869955179865
  20
-9824.625372895608
+9824.625372895607
   0
 LWPOLYLINE
   5
@@ -6082,8 +6276,6 @@ AcDbEntity
      1
   8
 0
-348
-F5
 100
 AcDbViewport
  10
@@ -6271,11 +6463,47 @@ EF
   3
 ACDB_RECOMPOSE_DATA
 350
-3764
+3769
   3
 AcDbVariableDictionary
 350
 5E
+  3
+APPDATA
+350
+3765
+  0
+SUN
+  5
+3766
+330
+EA
+100
+AcDbSun
+ 90
+        1
+290
+     0
+ 63
+     7
+421
+ 16777215
+ 40
+1.0
+291
+     1
+ 91
+  2455826
+ 92
+ 54000000
+292
+     0
+ 70
+     2
+ 71
+   256
+280
+     1
   0
 DICTIONARY
   5
@@ -6296,18 +6524,6 @@ ACAD_LAYERSTATES
 ACLYDICTIONARY
 360
 A1E
-  0
-DICTIONARY
-  5
-13C
-330
-10
-100
-AcDbDictionary
-280
-     1
-281
-     1
   0
 DICTIONARY
   5
@@ -6344,18 +6560,6 @@ ACAD_ENHANCEDBLOCK
 AcDbDynamicBlockRoundTripPurgePreventer
 360
 1644
-  0
-DICTIONARY
-  5
-309F
-330
-16C2
-100
-AcDbDictionary
-280
-     1
-281
-     1
   0
 DICTIONARY
   5
@@ -6861,7 +7065,7 @@ X-Ray
   0
 XRECORD
   5
-3764
+3769
 102
 {ACAD_REACTORS
 330
@@ -6930,6 +7134,22 @@ LAYEREVAL
 LAYERNOTIFY
 350
 1AF
+  0
+DICTIONARY
+  5
+3765
+102
+{ACAD_REACTORS
+330
+C
+102
+}
+330
+C
+100
+AcDbDictionary
+281
+     1
   0
 DICTIONARY
   5
@@ -7250,14 +7470,14 @@ ISO_A4_(210.00_x_297.00_MM)
 
  75
     16
-147
-1.0
  76
      0
  77
      2
  78
    300
+147
+1.0
 148
 0.0
 149
@@ -7285,7 +7505,7 @@ Layout1
  32
 0.0
  14
--9.980919592761551
+-9.98091959276155
  24
 -1.066860407482352
  34
@@ -7396,14 +7616,14 @@ C:\Documents and Settings\basas\Application Data\Autodesk\AutoCAD 2005\R16.1\enu
 
  75
     16
-147
-1.0
  76
      0
  77
      2
  78
    300
+147
+1.0
 148
 0.0
 149
@@ -7471,12 +7691,6 @@ LAYOUT
   5
 22
 102
-{ACAD_XDICTIONARY
-360
-205
-102
-}
-102
 {ACAD_REACTORS
 330
 1A
@@ -7534,14 +7748,14 @@ ISO_A4_(210.00_x_297.00_MM)
 
  75
      0
-147
-0.1148885871608098
  76
      0
  77
      2
  78
    300
+147
+0.1148885871608098
 148
 0.0
 149
@@ -7623,15 +7837,15 @@ MATERIAL
   5
 ED
 102
-{ACAD_XDICTIONARY
-360
-1F9
-102
-}
-102
 {ACAD_REACTORS
 330
 6A
+102
+}
+102
+{ACAD_XDICTIONARY
+360
+1F9
 102
 }
 330
@@ -7640,6 +7854,8 @@ ED
 AcDbMaterial
   1
 ByBlock
+ 72
+     1
  94
        63
   0
@@ -7647,15 +7863,15 @@ MATERIAL
   5
 EC
 102
-{ACAD_XDICTIONARY
-360
-1F7
-102
-}
-102
 {ACAD_REACTORS
 330
 6A
+102
+}
+102
+{ACAD_XDICTIONARY
+360
+1F7
 102
 }
 330
@@ -7664,6 +7880,8 @@ EC
 AcDbMaterial
   1
 ByLayer
+ 72
+     1
  94
        63
   0
@@ -7671,15 +7889,15 @@ MATERIAL
   5
 EE
 102
-{ACAD_XDICTIONARY
-360
-173
-102
-}
-102
 {ACAD_REACTORS
 330
 6A
+102
+}
+102
+{ACAD_XDICTIONARY
+360
+173
 102
 }
 330
@@ -7688,6 +7906,8 @@ EE
 AcDbMaterial
   1
 Global
+ 72
+     1
  43
 0.0007999999797903
  43
@@ -7878,6 +8098,8 @@ AcDbMLeaderStyle
 8.0
   3
 Standard
+341
+0
  44
 4.0
 300
@@ -7902,6 +8124,8 @@ Standard
      0
  46
 4.0
+343
+0
  94
 -1056964608
  47
@@ -8835,23 +9059,21 @@ TABLESTYLE
   5
 7F
 102
-{ACAD_XDICTIONARY
-360
-162
-102
-}
-102
 {ACAD_REACTORS
 330
 7E
+102
+}
+102
+{ACAD_XDICTIONARY
+360
+3767
 102
 }
 330
 7E
 100
 AcDbTableStyle
-280
-     0
   3
 Standard
  70
@@ -8875,7 +9097,7 @@ Standard
  62
      0
  63
-     7
+   257
 283
      0
  90
@@ -8929,7 +9151,7 @@ Standard
  62
      0
  63
-     7
+   257
 283
      0
  90
@@ -8983,7 +9205,7 @@ Standard
  62
      0
  63
-     7
+   257
 283
      0
  90
@@ -15307,7 +15529,7 @@ DictionaryVariables
 280
      0
   1
-STANDARD
+Standard
   0
 DICTIONARYVAR
   5
@@ -15325,7 +15547,7 @@ DictionaryVariables
 280
      0
   1
-STANDARD
+Standard
   0
 DICTIONARYVAR
   5
@@ -15453,9 +15675,9 @@ AcDbBlockElement
 300
 Base Point
  98
-       33
+       27
  99
-      197
+        1
 1071
         0
 100
@@ -15492,18 +15714,6 @@ AcDbBlockBasepointParameter
 0.0
 1032
 0.0
-  0
-DICTIONARY
-  5
-205
-330
-22
-100
-AcDbDictionary
-280
-     1
-281
-     1
   0
 DICTIONARY
   5
@@ -15549,29 +15759,13 @@ AcDbDictionary
 281
      1
   3
-BUMPTILE
-360
-175
-  3
-DIFFUSETILE
-360
-174
-  3
 FBXASSET
 360
 1FB
-  3
-OPACITYTILE
-360
-176
-  3
-REFLECTIONTILE
-360
-177
   0
 DICTIONARY
   5
-162
+3767
 330
 7F
 100
@@ -15583,7 +15777,7 @@ AcDbDictionary
   3
 ACAD_ROUNDTRIP_2008_TABLESTYLE_CELLSTYLEMAP
 360
-3763
+3768
   0
 XRECORD
   5
@@ -15808,46 +16002,6 @@ CB4C7BED567C03504B010214000A0000080000CC70623B3DEE336E79000000790000001B00000000
 322D343644302D413938332D3331353338454246344243312F6469726563746F72792E786D6C504B01021400140006080800CC70623B0D6EF93BFE000000A00100003B000000000000000000000000000D1000006662782F39464131463745442D413632322D343644302D413938332D3331353338454246344243312F7265
 310
 736F75726365732F636F72652E786D6C504B0506000000000E000E0080040000641100000000
-  0
-XRECORD
-  5
-175
-102
-{ACAD_REACTORS
-330
-173
-102
-}
-330
-173
-100
-AcDbXrecord
-280
-     1
-270
-     1
-271
-     1
-  0
-XRECORD
-  5
-174
-102
-{ACAD_REACTORS
-330
-173
-102
-}
-330
-173
-100
-AcDbXrecord
-280
-     1
-270
-     1
-271
-     1
   0
 XRECORD
   5
@@ -17157,57 +17311,17 @@ D4601CCF7AE34C6DB36F504B01021400140006080800327487530000000000000000000000003700
 310
 006662782F636F72652E786D6C504B0102140014000608080032748753C03DB8D907010000B201000008000000000000000000000000003A8F0000636F72652E786D6C504B050600000000120012002D060000679000000000
   0
-XRECORD
-  5
-176
-102
-{ACAD_REACTORS
-330
-173
-102
-}
-330
-173
-100
-AcDbXrecord
-280
-     1
-270
-     1
-271
-     1
-  0
-XRECORD
-  5
-177
-102
-{ACAD_REACTORS
-330
-173
-102
-}
-330
-173
-100
-AcDbXrecord
-280
-     1
-270
-     1
-271
-     1
-  0
 CELLSTYLEMAP
   5
-3763
+3768
 102
 {ACAD_REACTORS
 330
-162
+3767
 102
 }
 330
-162
+3767
 100
 AcDbCellStyleMap
  90
@@ -17851,7 +17965,7 @@ ACDSDATA
  70
      2
  71
-     8
+     2
   0
 ACDSSCHEMA
  90
@@ -17875,7 +17989,7 @@ ACDSRECORD
  95
         0
  90
-        1
+        2
   2
 AcDbDs::TreatedAsObjectData
 280
@@ -17887,7 +18001,7 @@ ACDSRECORD
  95
         0
  90
-        2
+        3
   2
 AcDbDs::Legacy
 280
@@ -17899,7 +18013,7 @@ ACDSRECORD
   1
 AcDbDs::ID
  90
-        3
+        4
   2
 AcDs:Indexable
 280
@@ -17911,7 +18025,7 @@ ACDSRECORD
   1
 AcDbDs::ID
  90
-        4
+        5
   2
 AcDbDs::HandleAttribute
 280
@@ -17923,6 +18037,72 @@ ACDSSCHEMA
  90
         1
   1
+AcDb3DSolid_ASM_Data
+  2
+AcDbDs::ID
+280
+    10
+ 91
+        8
+  2
+ASM_Data
+280
+    15
+ 91
+        0
+101
+ACDSRECORD
+ 95
+        1
+ 90
+        2
+  2
+AcDbDs::TreatedAsObjectData
+280
+     1
+291
+     1
+101
+ACDSRECORD
+ 95
+        1
+ 90
+        3
+  2
+AcDbDs::Legacy
+280
+     1
+291
+     1
+101
+ACDSRECORD
+  1
+AcDbDs::ID
+ 90
+        4
+  2
+AcDs:Indexable
+280
+     1
+291
+     1
+101
+ACDSRECORD
+  1
+AcDbDs::ID
+ 90
+        5
+  2
+AcDbDs::HandleAttribute
+280
+     7
+282
+     1
+  0
+ACDSSCHEMA
+ 90
+        2
+  1
 AcDbDs::TreatedAsObjectDataSchema
   2
 AcDbDs::TreatedAsObjectData
@@ -17933,7 +18113,7 @@ AcDbDs::TreatedAsObjectData
   0
 ACDSSCHEMA
  90
-        2
+        3
   1
 AcDbDs::LegacySchema
   2
@@ -17945,7 +18125,7 @@ AcDbDs::Legacy
   0
 ACDSSCHEMA
  90
-        3
+        4
   1
 AcDbDs::IndexedPropertySchema
   2
@@ -17957,7 +18137,7 @@ AcDs:Indexable
   0
 ACDSSCHEMA
  90
-        4
+        5
   1
 AcDbDs::HandleAttributeSchema
   2
